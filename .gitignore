@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Frameworks & builds
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+
+# Testing & coverage
+coverage/
+playwright-report/
+test-results/
+
+# Local DB & OS/Editor noise
+pgdata/
+*.db
+*.sqlite
+.DS_Store
+Thumbs.db
+*.log
